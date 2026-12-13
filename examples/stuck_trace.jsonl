@@ -1,0 +1,9 @@
+{"tool": "search_docs", "args": {"query": "refund policy"}}
+{"tool": "read_page", "args": {"url": "https://example.com/refunds"}}
+{"tool": "search_docs", "args": {"query": "refund policy EU"}}
+{"tool": "read_page", "args": {"url": "https://example.com/refunds"}}
+{"tool": "search_docs", "args": {"query": "refund policy EU"}}
+{"tool": "read_page", "args": {"url": "https://example.com/refunds"}}
+{"tool": "search_docs", "args": {"query": "refund policy EU"}}
+{"tool": "read_page", "args": {"url": "https://example.com/refunds"}}
+{"tool": "answer", "args": {"text": "..."}}

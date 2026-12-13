@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-loop-guard"
+version = "0.1.0"
+description = "Stop LLM agents stuck in tool-call loops: repeats, cycles, error streaks and step budgets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sri Ruthuhasa Komma" }]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["agent_loop_guard"]
